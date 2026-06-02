@@ -1,0 +1,107 @@
+---
+title: "Conduct Votes and Record Formal Decisions in Comitari"
+sidebarTitle: "Voting"
+description: "Call votes during meetings, choose the right vote type, record individual positions, and archive decisions with a permanent, tamper-proof record."
+---
+
+Formal votes are the mechanism by which committees convert deliberation into decisions. Comitari supports several vote types to match the needs of different governance contexts — from quick unanimous consent for routine matters to fully recorded votes where each member's position is captured individually. Every vote result is automatically linked to its meeting, its agenda item, and the member records present at the time, creating a traceable audit trail.
+
+## Starting a vote during a meeting
+
+Votes are always called from within an open meeting. Make sure the meeting is **In Progress** and quorum has been confirmed before proceeding.
+
+<Steps>
+
+### Open the relevant agenda item
+
+In the active meeting view, click the agenda item that requires a decision. The item detail panel opens on the right side of the screen. Items marked as type **Vote** will prompt you to call a vote automatically; you can also call a vote on **Discussion** items if a resolution is reached.
+
+### Click "Call Vote"
+
+Click the **Call Vote** button within the agenda item panel. The vote configuration dialog appears.
+
+### Choose the vote type
+
+Select the method that fits your meeting format and governance rules:
+
+- **Unanimous Consent** — The Chair asks whether any member objects. If no objection is raised, the motion passes without a formal count. Best used for routine or uncontroversial items.
+- **Show of Hands (Manual Tally)** — The Chair counts raised hands in the room. You enter the final tally (For, Against, Abstain) manually. Useful for in-person meetings where speed matters.
+- **Recorded Vote** — Each member individually casts their vote through Comitari. The platform records each member's position by name. Required for significant decisions and recommended whenever there is any dissent.
+
+### Cast votes (recorded votes only)
+
+For a **Recorded Vote**, Comitari opens a voting prompt for each present member. Each member selects one of:
+
+- **For** — In favour of the motion
+- **Against** — Opposed to the motion
+- **Abstain** — Declining to vote without opposing
+
+Members can cast their votes from their own devices, or the Secretary can record votes on their behalf if members are participating by voice only.
+
+### Review the results
+
+Once all votes are submitted (or the Chair closes the vote), Comitari displays the final tally and automatically determines whether the motion **Passed** or **Failed** based on the committee's configured voting threshold. The result is shown prominently in the meeting view.
+
+### Confirm and record the decision
+
+Click **Confirm Decision** to record the outcome against the agenda item. The decision — including the motion text, vote counts, and pass/fail determination — is immediately saved to the committee's **Decision Archive** and will appear in the meeting minutes.
+
+</Steps>
+
+---
+
+## Setting the voting threshold
+
+Voting thresholds are configured at the committee level, not per meeting. To update your threshold:
+
+1. Open your committee and go to **Settings**.
+2. Under **Governance**, find the **Voting Threshold** field.
+3. Choose from the preset options or enter a custom percentage:
+   - **Simple majority** — More than 50% of votes cast
+   - **Two-thirds supermajority** — At least 66.7% of votes cast
+   - **Three-quarters supermajority** — At least 75% of votes cast
+   - **Unanimous** — 100% of eligible members must vote For
+4. Save your changes.
+
+The threshold you set here applies to all recorded votes in all meetings of that committee. Individual agenda items cannot override it unless you create a separate committee for that purpose.
+
+<Tip>
+If your organization's bylaws specify different thresholds for different decision types (for example, simple majority for procedural matters and two-thirds for bylaw amendments), consider creating distinct committees or sub-committees for each governance context.
+</Tip>
+
+---
+
+## What happens when a vote is tied
+
+A tied vote — where For and Against counts are equal — is treated as a **Failed** motion by default, because the motion did not achieve the required threshold. Comitari records the result as **Failed (Tied)** in the decision archive.
+
+If your governance documents grant the Chair a casting vote in the event of a tie, the Chair can select **Cast Casting Vote** to break the tie before confirming the decision. This option is only available if it has been enabled in the committee's settings by an organization admin.
+
+---
+
+## Editing a vote result before minutes are approved
+
+Mistakes happen. If a vote result was recorded incorrectly, you can correct it as long as the meeting minutes have not yet been approved:
+
+1. Open the closed meeting and navigate to the **Decisions** tab.
+2. Find the vote you need to correct and click **Edit Vote**.
+3. Adjust the tally or individual member positions as needed.
+4. Save the correction. An edit note is automatically appended to the record showing who made the change and when.
+
+<Warning>
+Once the meeting minutes are **Approved and Published**, all decisions recorded in those minutes become immutable. You cannot edit vote results, change pass/fail outcomes, or alter member positions after that point. If a genuine error is discovered post-approval, you must call a formal motion to rescind or amend the original decision in a subsequent meeting.
+</Warning>
+
+---
+
+## Viewing past votes in the decision archive
+
+Every confirmed decision is stored permanently in the **Decision Archive**, accessible from both the committee view and the individual meeting record.
+
+To browse past decisions:
+
+1. Open your committee and click the **Decisions** tab.
+2. Use the search bar and filters to narrow by date range, agenda item type, or pass/fail outcome.
+3. Click any decision to see the full detail: motion text, vote type, individual member positions (for recorded votes), the threshold that was applied, and a link back to the originating meeting and minutes.
+
+The decision archive is read-only for all users once minutes are approved. Organization admins can export the archive as a CSV or PDF for reporting and compliance purposes.

@@ -1,0 +1,86 @@
+---
+title: "Understanding Committees in Comitari — Core Concepts"
+sidebarTitle: "Committees"
+description: "Learn what committees are in Comitari, how they are structured, and how they relate to meetings, decisions, and members in your organization."
+---
+
+A committee is the core organizational unit in Comitari. It represents a named group within your organization that holds meetings, makes decisions, and manages its own roster of members. Every meeting, agenda item, vote, and recorded decision belongs to a committee — giving you a clean, auditable record of governance activity scoped to the group responsible for it. Whether you're managing a board of directors, a finance subcommittee, or a short-lived working group, Comitari gives each committee its own space to operate independently while remaining part of your broader organizational structure.
+
+## Types of Committees
+
+Comitari supports two broad categories of committees to reflect how real organizations are structured.
+
+<CardGroup cols={2}>
+  <Card title="Standing Committees" icon="building-columns" href="guides/create-committee">
+    Permanent committees that operate on an ongoing basis — such as a board of directors, audit committee, or executive committee. These committees meet regularly and have a stable membership over time.
+  </Card>
+  <Card title="Ad-hoc Committees" icon="clock" href="guides/create-committee">
+    Temporary committees created for a specific purpose or project. Once their mandate is fulfilled, ad-hoc committees can be archived without affecting the rest of your governance records.
+  </Card>
+</CardGroup>
+
+## Committee Structure
+
+Every committee in Comitari is built around a consistent set of attributes that define who it is, what it does, and who sits on it.
+
+| Attribute | Description |
+|---|---|
+| **Name** | A unique, human-readable identifier for the committee within your organization. |
+| **Description** | A plain-language summary of the committee's mandate and purpose. |
+| **Members** | The people assigned to the committee, each with a defined role. |
+| **Meetings** | The scheduled and historical sessions held by the committee. |
+| **Decisions** | The formal outcomes recorded from each meeting. |
+
+### Member Roles Within a Committee
+
+Each person on a committee holds one of three roles that determine what they can do inside that committee's space:
+
+<CardGroup cols={3}>
+  <Card title="Chair" icon="gavel" href="configuration/roles-permissions">
+    Leads meetings, sets agendas, and is responsible for ensuring decisions are properly recorded and followed up on.
+  </Card>
+  <Card title="Secretary" icon="pen-to-square" href="configuration/roles-permissions">
+    Manages scheduling, drafts minutes, records votes, and maintains the official record of the committee's activity.
+  </Card>
+  <Card title="Member" icon="user" href="configuration/roles-permissions">
+    Participates in meetings, contributes to deliberations, and casts votes on agenda items and motions.
+  </Card>
+</CardGroup>
+
+## How Committees Relate to Meetings and Decisions
+
+Committees, meetings, and decisions form a clear hierarchy in Comitari. Understanding this relationship helps you navigate your governance records and know exactly where to find any piece of information.
+
+```
+Organization
+└── Committee
+    └── Meeting
+        └── Agenda Item
+            └── Decision
+```
+
+- A **committee** owns all the meetings held by that group.
+- A **meeting** contains the agenda items discussed in a given session.
+- Each **agenda item** can produce a **decision** — a formally recorded outcome that becomes part of the committee's permanent audit trail.
+
+This structure means you can always trace any decision back to the exact meeting and agenda item that produced it, and see exactly who voted, when, and with what result.
+
+<Note>
+  Every organization in Comitari has one primary governance body — typically your main board or governing committee. This committee serves as the default top-level group and is created automatically when your organization is set up. You can rename and configure it, but it cannot be deleted while other committees exist beneath it.
+</Note>
+
+## Creating and Managing Committees
+
+To create a new committee, navigate to **Committees** in the main sidebar and select **New Committee**. You'll be prompted to give it a name, write a description, and assign an initial chair. You can add additional members and configure the committee's settings at any time after creation.
+
+<Tip>
+  Write a clear, specific description for every committee you create. When your organization grows to have many committees, a well-written description makes it easy for members — especially newcomers — to understand each group's mandate without having to ask.
+</Tip>
+
+## Archiving Committees
+
+When an ad-hoc committee has completed its work, or a standing committee is dissolved, you can archive it rather than delete it. Archiving preserves the full historical record of meetings and decisions while removing the committee from active views. Archived committees remain searchable and their records remain part of your audit trail.
+
+<Info>
+  Archiving a committee does not affect any of its historical data. All past meetings, minutes, votes, and decisions remain intact and accessible to organization admins and authorized members.
+</Info>

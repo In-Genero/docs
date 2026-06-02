@@ -1,0 +1,90 @@
+---
+title: "How Meetings Work in Comitari — Lifecycle and Agenda"
+sidebarTitle: "Meetings"
+description: "Understand the full meeting lifecycle in Comitari — from scheduling and agenda-setting through attendance, quorum, and finalized minutes."
+---
+
+A meeting in Comitari is a scheduled session of a committee where members come together to deliberate, vote, and record decisions. Each meeting is tied to exactly one committee and contains a structured agenda, a list of attendees, and a set of outcomes that are captured in automatically generated minutes. Comitari treats meetings as the primary unit of governance activity — everything from informal discussions to formal votes flows through the meeting record, ensuring nothing is lost and every decision is traceable to the session that produced it.
+
+## The Meeting Lifecycle
+
+Every meeting in Comitari moves through a defined set of states from creation to completion. Understanding these states helps you know what actions are available at each stage and who is responsible for moving the meeting forward.
+
+<CardGroup cols={2}>
+  <Card title="1 · Draft" icon="file-pen" href="guides/run-meeting">
+    The meeting has been created but not yet confirmed. The chair or secretary can build out the agenda, set the date and time, and invite attendees. No notifications are sent until the meeting is scheduled.
+  </Card>
+  <Card title="2 · Scheduled" icon="calendar-check" href="guides/run-meeting">
+    The meeting is confirmed and attendees have been notified. The agenda is visible to all members. Last-minute agenda changes are still possible but should be communicated clearly to attendees.
+  </Card>
+  <Card title="3 · In Progress" icon="circle-play" href="guides/run-meeting">
+    The meeting is actively underway. The secretary can record attendance, work through agenda items, capture discussions, and log votes in real time as deliberations happen.
+  </Card>
+  <Card title="4 · Completed" icon="circle-check" href="guides/run-meeting">
+    The meeting has ended. Minutes have been finalized and decisions have been formally recorded. The meeting record is now part of the committee's permanent audit trail.
+  </Card>
+</CardGroup>
+
+<Info>
+  Only organization admins, committee chairs, and committee secretaries can advance a meeting from one state to the next. Regular committee members receive notifications and can view meeting details, but cannot change the meeting's status.
+</Info>
+
+## Agenda Items
+
+The agenda is the backbone of every meeting in Comitari. Before a meeting begins, the chair or secretary builds a list of agenda items — each one representing a discrete topic, motion, or matter to be addressed during the session.
+
+Each agenda item contains:
+
+| Field | Description |
+|---|---|
+| **Title** | A short, descriptive label for the item (e.g., "Approval of Q2 budget"). |
+| **Description** | Supporting context, background notes, or attached documents relevant to the item. |
+| **Type** | Whether the item is for discussion, a motion to be voted on, or an information item. |
+| **Outcome** | The decision or resolution recorded once the item has been addressed. |
+| **Order** | The sequence in which the item appears on the agenda. |
+
+Items can be reordered, added, or removed while the meeting is in **Draft** or **Scheduled** state. Once a meeting moves to **In Progress**, the agenda is locked to preserve the integrity of the record.
+
+<Tip>
+  Prepare your agenda well in advance and share it with committee members before the meeting. Giving members time to review materials, ask questions, and come prepared leads to sharper deliberations, faster decisions, and more complete minutes.
+</Tip>
+
+## Recording Attendance
+
+When a meeting moves to **In Progress**, the secretary records which members are present. Comitari uses this attendance record to determine whether quorum has been reached before allowing formal votes to proceed.
+
+Attendance is captured per member and can reflect one of three statuses:
+
+- **Present** — the member is attending in person or remotely.
+- **Absent with notice** — the member notified in advance that they would not attend.
+- **Absent** — the member did not attend and gave no prior notice.
+
+## Quorum
+
+Quorum is the minimum number (or proportion) of members who must be present for a meeting's decisions to be considered valid. Comitari enforces quorum rules automatically based on the settings configured for each committee.
+
+<Note>
+  If quorum is not reached, Comitari will flag the meeting accordingly and prevent formal votes from being recorded until attendance meets the required threshold. You can still proceed with discussion-only items, but no binding decisions can be logged without quorum.
+</Note>
+
+Each committee's quorum requirement is set by the organization admin or committee chair and can be expressed as either a fixed number of members or a percentage of the total membership.
+
+## Meeting Minutes
+
+When a meeting reaches the **Completed** state, Comitari generates a structured summary of everything that was recorded during the session. Minutes include:
+
+- **Date, time, and location** of the meeting
+- **Attendees** and their attendance status
+- **Agenda items** addressed, with notes on discussion
+- **Decisions and votes** recorded for each item
+- **Action items** assigned to specific members, if any
+
+Minutes are attached to the meeting record and are visible to all committee members. The secretary can review and annotate the draft minutes before they are finalized, but once approved, the minutes become a locked part of the audit trail.
+
+<Accordion title="Can minutes be edited after they are finalized?">
+  Once meeting minutes are finalized and approved, they are locked and cannot be edited. This preserves the integrity of your governance record. If a factual error is discovered after finalization, the correct approach is to note the correction as an agenda item in the next meeting and record the amendment in those minutes — which is standard governance practice.
+</Accordion>
+
+## Scheduling Recurring Meetings
+
+For standing committees that meet on a regular cadence — monthly board meetings, weekly working group check-ins — Comitari lets you configure a recurring meeting schedule. Each occurrence is created as an independent meeting with its own agenda and attendance record, while being grouped together in the committee's meeting history for easy navigation.

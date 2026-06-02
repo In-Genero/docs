@@ -1,0 +1,92 @@
+---
+title: "Decisions and Voting in Comitari — Audit Trail Guide"
+sidebarTitle: "Decisions"
+description: "Learn how Comitari records formal decisions, handles different voting methods, and maintains an immutable audit trail for your organization."
+---
+
+A decision in Comitari is the formal outcome of an agenda item — the official record of what a committee resolved during a meeting. Decisions are not informal notes or summaries; they are structured, timestamped records that capture exactly what was proposed, how members voted, and what the committee determined. Every decision is permanently tied to the agenda item and meeting that produced it, giving your organization a clear, navigable archive of every formal resolution ever made. This audit trail is one of the most important features Comitari provides: it means you can always answer the question "what did we decide, and why?" with precision.
+
+## Decision Types
+
+Not every agenda item produces the same kind of outcome. Comitari recognizes four distinct decision types to accurately reflect what happened during deliberation:
+
+<CardGroup cols={2}>
+  <Card title="Motion Passed" icon="circle-check" href="guides/voting">
+    The motion was put to a vote and received sufficient support to be approved. The resolution is recorded and takes effect as determined by the committee.
+  </Card>
+  <Card title="Motion Rejected" icon="circle-xmark" href="guides/voting">
+    The motion was put to a vote and did not receive sufficient support to pass. The rejection is formally recorded as the outcome.
+  </Card>
+  <Card title="Tabled" icon="clock-rotate-left" href="guides/voting">
+    The committee chose to defer the motion to a future meeting without voting on it. The item remains open and will appear in a future agenda.
+  </Card>
+  <Card title="Noted" icon="circle-info" href="guides/voting">
+    The item was received and acknowledged by the committee without requiring a vote. Typically used for information items, reports, or updates.
+  </Card>
+</CardGroup>
+
+## Voting Methods
+
+Comitari supports three voting methods to accommodate different levels of formality and transparency. The secretary or chair selects the appropriate method before opening a vote on any agenda item.
+
+### Show of Hands (Manual)
+
+The simplest method, used for routine or non-contentious motions. The chair calls the vote and the secretary records the aggregate result — the total number of votes in favour, against, and abstaining. Individual votes are not attributed to named members in this method.
+
+### Recorded Vote
+
+A recorded vote logs each member's individual vote — **in favour**, **against**, or **abstain** — against their name. Use this method when transparency or accountability requires a full record of how each person voted. Recorded votes appear in full detail in the meeting minutes and the decision archive.
+
+### Unanimous Consent
+
+The chair proposes that the motion be adopted without objection. If no member objects, the motion passes unanimously. If any member objects, the matter is put to a formal vote using one of the other two methods. Unanimous consent is a fast-track mechanism for uncontested matters.
+
+## The Decision Audit Trail
+
+Every decision recorded in Comitari — regardless of type or voting method — is part of a permanent, tamper-evident audit trail. The audit record for each decision includes:
+
+| Field | Details Captured |
+|---|---|
+| **Decision text** | The exact wording of the motion or resolution as recorded. |
+| **Decision type** | Passed, rejected, tabled, or noted. |
+| **Voting method** | Show of hands, recorded vote, or unanimous consent. |
+| **Vote tally** | Total votes in favour, against, and abstaining. |
+| **Individual votes** | Each member's vote (for recorded votes only). |
+| **Quorum status** | Whether quorum was met at the time of the vote. |
+| **Timestamp** | The exact date and time the decision was recorded. |
+| **Meeting reference** | The committee, meeting, and agenda item that produced the decision. |
+
+<Note>
+  Recorded decisions in Comitari are immutable. Once a decision has been saved and the meeting minutes finalized, the decision record cannot be altered or deleted. This is by design — your governance record must be trustworthy. If a decision needs to be revisited or reversed, the correct process is to bring a new motion before the committee at a future meeting, which creates a new decision in the audit trail.
+</Note>
+
+## Accessing the Decision Archive
+
+Every committee maintains a searchable archive of all decisions ever recorded. To access it, navigate to the relevant committee and select the **Decisions** tab. You can filter decisions by:
+
+- **Date range** — to find decisions made during a specific period.
+- **Decision type** — to see all passed motions, all tabled items, and so on.
+- **Keyword** — to search the text of decisions across the entire archive.
+- **Meeting** — to see all decisions from a specific session.
+
+<Tip>
+  When drafting a new motion, use the decision archive to check whether your committee has addressed a similar topic before. Referencing prior decisions in the meeting minutes creates continuity and helps new members understand the committee's history.
+</Tip>
+
+## Referencing Past Decisions
+
+Every decision in Comitari has a unique reference identifier that you can cite in documents, emails, and future meeting materials. This makes it easy to say "as per Decision #2024-BC-047" with confidence that anyone with access to Comitari can look up exactly what was decided. References appear in the decision detail view and can be copied directly from the archive.
+
+<Accordion title="What happens if quorum is not met?">
+  If quorum is not reached when a vote is called, Comitari will block the vote from being recorded as a formal decision. You have two options:
+
+  1. **Wait for additional members to join.** If the meeting is still in progress and missing members can be reached, you can pause the item and revisit it once quorum is confirmed.
+
+  2. **Table the item.** Record the agenda item as "Tabled" and carry it forward to the next meeting, at which point a full quorum can vote properly.
+
+  Any votes taken without quorum are not recognized as binding decisions and cannot be recorded as such in Comitari. This protects the legitimacy of your committee's governance record and ensures decisions cannot be challenged on procedural grounds later.
+</Accordion>
+
+<Info>
+  Quorum thresholds are configured per committee by the organization admin or committee chair. If you are unsure what quorum applies to your committee, check the committee settings or ask your organization admin.
+</Info>

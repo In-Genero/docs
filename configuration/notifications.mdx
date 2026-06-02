@@ -1,0 +1,124 @@
+---
+title: "Configure Notifications and Email Alerts in Comitari"
+sidebarTitle: "Notifications"
+description: "Learn how to control which meeting, voting, and document alerts you receive in Comitari and choose whether they arrive by email, in-app, or both."
+---
+
+Comitari sends notifications to keep every committee member informed at the right moment — whether a meeting is approaching, a vote has opened, or new minutes are ready for review. You control exactly which alerts you receive and through which channel, so you can stay on top of governance activity without being overwhelmed. Organization admins can also configure default notification preferences that apply to all members, ensuring new joiners start with sensible settings from day one.
+
+## Access Your Notification Settings
+
+To open your personal notification preferences, click your **profile avatar** in the top-right corner of the screen and select **Notifications** from the dropdown menu. The Notifications settings page is divided into two sections: **Email Notifications** and **In-App Notifications**.
+
+---
+
+## Notification Types
+
+Comitari generates notifications for the following events:
+
+<Accordion title="Meeting Invitations and Agenda Published">
+  Sent when you are added to a scheduled meeting or when the committee Chair or Secretary publishes the official agenda for an upcoming meeting. This notification gives you time to review agenda items and prepare contributions before the meeting begins.
+</Accordion>
+
+<Accordion title="Meeting Reminders">
+  Comitari sends automatic reminders at **24 hours** and **1 hour** before each meeting you are scheduled to attend. Reminders include the meeting title, start time (in your organization's timezone), location or video call link, and a link to the published agenda.
+</Accordion>
+
+<Accordion title="Voting Opened or Closed">
+  Sent when a Chair opens a new vote in a committee you belong to, and again when the voting period closes and results are available. Members and Chairs who are eligible to vote receive the "Voting Opened" alert; all committee members receive the "Voting Closed" summary.
+</Accordion>
+
+<Accordion title="Minutes Published and Ready for Review">
+  Sent when the Secretary or Chair publishes a draft of the meeting minutes. This notification prompts eligible reviewers — typically the Chair and committee members — to read through the minutes and submit any corrections before final approval.
+</Accordion>
+
+<Accordion title="New Documents Uploaded">
+  Sent when any committee member uploads a new document to a committee you belong to. The notification includes the document name, uploader, and a direct link to the file.
+</Accordion>
+
+<Accordion title="Member Invitations Accepted">
+  Sent to the Chair and Secretary of a committee when a newly invited member accepts their invitation and joins the committee. Organization Admins receive this notification for all committees.
+</Accordion>
+
+---
+
+## Enable or Disable Notification Types
+
+<Steps>
+  <Step title="Open Notification Settings">
+    Go to your **Profile Menu → Notifications**.
+  </Step>
+  <Step title="Choose a Delivery Channel">
+    At the top of the page, you will see two columns of toggles: **Email** and **In-App**. You can enable or disable each notification type independently for each channel. For example, you can receive meeting reminders by email while turning off the in-app banner for the same event.
+  </Step>
+  <Step title="Toggle Individual Notification Types">
+    Scroll through the list of notification types and use the toggles to enable (blue) or disable (grey) each one for email and in-app delivery respectively.
+  </Step>
+  <Step title="Save Your Preferences">
+    Click **Save Preferences** at the bottom of the page. Your changes take effect immediately for all future notifications.
+  </Step>
+</Steps>
+
+<Note>
+  Disabling a notification type only affects your personal alerts. Other committee members retain their own notification preferences independently.
+</Note>
+
+---
+
+## Email vs. In-App Notifications
+
+Comitari supports two delivery channels for all notification types:
+
+| Channel | How it works |
+|---|---|
+| **Email** | Sent to the email address associated with your Comitari account. Useful for staying informed even when you are not logged in to the platform. |
+| **In-App** | Displayed as a badge and alert inside the Comitari interface. Accessible from the 🔔 bell icon in the top navigation bar. In-app notifications are visible only when you are logged in. |
+
+You can enable both channels for the same notification type — for example, to receive a meeting reminder email the day before, plus an in-app banner one hour before the meeting. Enabling both channels does not create duplicate messages for the same event; each channel fires its own notification independently according to your preferences.
+
+---
+
+## Default Notification Preferences for All Members
+
+Organization admins can set the default notification preferences that apply to every new member who joins the organization. These defaults take effect the first time a member logs in; individual members can then override them from their own profile settings.
+
+<Steps>
+  <Step title="Open Organization Notification Defaults">
+    Navigate to **Settings → Notifications** (available only to Organization Admins).
+  </Step>
+  <Step title="Configure Default Toggles">
+    The same grid of notification types and channel toggles appears here. Any toggle you enable becomes the default "on" state for new members; any toggle you disable becomes the default "off" state.
+  </Step>
+  <Step title="Apply to Existing Members (Optional)">
+    If you want to push the new defaults to all existing members — overriding any personal customizations they have made — check the box labeled **Apply these defaults to all existing members** before saving.
+  </Step>
+  <Step title="Save Default Settings">
+    Click **Save Default Settings**. New members will automatically inherit these preferences on their first login.
+  </Step>
+</Steps>
+
+<Warning>
+  Using **Apply these defaults to all existing members** will overwrite every member's personal notification preferences. This action cannot be undone automatically — members will need to re-configure their individual settings manually if they want to restore their previous preferences.
+</Warning>
+
+---
+
+## Notification Defaults by Role
+
+The table below shows which notification types are enabled by default for each committee-level role when the organization admin has not customized the defaults.
+
+| Notification Type | Chair | Secretary | Member | Observer |
+|---|:---:|:---:|:---:|:---:|
+| Meeting invitation received | ✅ Email + In-App | ✅ Email + In-App | ✅ Email + In-App | ✅ Email + In-App |
+| Agenda published | ✅ Email + In-App | ✅ Email + In-App | ✅ Email + In-App | ✅ In-App only |
+| 24-hour meeting reminder | ✅ Email + In-App | ✅ Email + In-App | ✅ Email + In-App | ✅ In-App only |
+| 1-hour meeting reminder | ✅ Email + In-App | ✅ Email + In-App | ✅ In-App only | ❌ |
+| Voting opened | ✅ Email + In-App | ✅ In-App only | ✅ Email + In-App | ✅ In-App only |
+| Voting closed | ✅ Email + In-App | ✅ In-App only | ✅ Email + In-App | ✅ In-App only |
+| Minutes published | ✅ Email + In-App | ✅ Email + In-App | ✅ In-App only | ✅ In-App only |
+| New document uploaded | ✅ In-App only | ✅ In-App only | ✅ In-App only | ✅ In-App only |
+| Member invitation accepted | ✅ Email + In-App | ✅ In-App only | ❌ | ❌ |
+
+<Tip>
+  **Recommended settings for committee Chairs:** Enable email delivery for Meeting Invitations, Voting Opened/Closed, and Minutes Published so you never miss a governance action that requires your attention or approval — even when you are away from the platform. Keep New Document Uploaded as in-app only to reduce email volume from routine uploads.
+</Tip>

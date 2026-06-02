@@ -1,0 +1,78 @@
+{
+  "projectType": "saas",
+  "projectName": "Comitari",
+  "projectDescription": "A governance and committee management platform that helps organizations run structured meetings, manage deliberations, track decisions, and coordinate members.",
+  "theme": "willow",
+  "primaryColor": "#6B4F9E",
+  "lightColor": "#8C6CC2",
+  "darkColor": "#4A357A",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "account-setup"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/committees",
+              "concepts/meetings",
+              "concepts/decisions",
+              "concepts/members"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/create-committee",
+              "guides/run-meeting",
+              "guides/voting",
+              "guides/manage-members",
+              "guides/documents"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/organization-settings",
+              "configuration/roles-permissions",
+              "configuration/notifications"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "faq",
+              "troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Committee creation and management",
+    "Structured meeting agendas",
+    "Voting and deliberation tools",
+    "Decision tracking and audit trail",
+    "Member roles and permissions",
+    "Document and minutes management",
+    "Notification and reminders",
+    "Organization-level settings"
+  ],
+  "publicApiSurface": [
+    "Create and configure committees",
+    "Schedule and run meetings",
+    "Cast votes and record decisions",
+    "Invite and manage members",
+    "Upload and share documents",
+    "View decision history and audit log"
+  ]
+}

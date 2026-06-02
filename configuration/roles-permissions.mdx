@@ -1,0 +1,141 @@
+---
+title: "Comitari Roles and Permissions: Complete Reference Guide"
+sidebarTitle: "Roles & Permissions"
+description: "Understand every role in Comitari, from Organization Admin to Observer, and see exactly which actions each role is permitted to perform."
+---
+
+Comitari uses a two-tier permission model that separates organization-wide authority from committee-level responsibilities. This design lets you grant broad administrative access to the people who manage your entire organization while giving each committee its own distinct leadership structure. Because governance needs vary across committees, a single person can hold different roles in different committees simultaneously — providing flexibility without compromising control.
+
+## Permission Levels Overview
+
+Comitari organizes roles into two distinct levels:
+
+- **Organization level** — controls access to platform-wide settings, member management, and all committees.
+- **Committee level** — controls participation, leadership, and decision-making within a single committee.
+
+Every user has exactly one organization-level role. Within each committee they belong to, they are also assigned one committee-level role.
+
+---
+
+## Organization-Level Roles
+
+### Organization Admin
+
+The Organization Admin has unrestricted access to every part of the Comitari platform. This role is intended for the people responsible for governing the platform itself — typically an IT administrator, executive director, or governance officer.
+
+Organization Admins can:
+
+- Create, configure, and delete any committee
+- Invite and remove members across the entire organization
+- Manage organization settings, branding, and privacy configuration
+- View and export all meeting records, minutes, and decisions
+- Assign or change any member's organization-level role
+- Access billing and subscription settings
+
+### Organization Member
+
+The Organization Member role is the default role assigned to everyone invited to the platform. It grants access to the organization's shared directory and profile, but does not confer any committee-specific authority on its own.
+
+Organization Members can:
+
+- View the organization profile and public member directory
+- Be added to committees (where they receive a committee-level role)
+- Receive organization-wide announcements and notifications
+
+---
+
+## Committee-Level Roles
+
+### Chair
+
+The Chair leads the committee and is responsible for facilitating meetings and driving deliberations to a conclusion. This role is typically held by an elected or appointed committee leader.
+
+### Secretary
+
+The Secretary handles the administrative backbone of the committee — preparing agendas before meetings and capturing the official record of what was discussed and decided during them.
+
+### Member
+
+The Member role covers active participants in the committee's work. Members attend meetings, contribute to deliberations, and cast votes on items brought to a ballot.
+
+### Observer
+
+The Observer role provides read-only visibility into committee activity. Observers can follow meetings and review documents but cannot vote, comment, or modify any committee content.
+
+<Tip>
+  Use the **Observer** role for stakeholders such as auditors, board liaisons, or external advisors who need full visibility into committee work but should not influence votes or deliberations. This keeps your decision records clean while maintaining transparency with key stakeholders.
+</Tip>
+
+<Note>
+  A person can hold **different committee-level roles in different committees**. For example, someone might be a Chair in the Finance Committee and a Member in the HR Committee. Changing a person's role in one committee has no effect on their role in any other committee.
+</Note>
+
+---
+
+## Permission Matrix
+
+The table below shows which actions each role can perform. Organization Admin permissions apply across all committees regardless of their committee-level role.
+
+| Action | Org Admin | Chair | Secretary | Member | Observer |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Create a committee | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Delete a committee | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Schedule a meeting | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Publish an agenda | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Call a vote | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Cast a vote | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Record meeting minutes | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Approve minutes | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Upload documents | ✅ | ✅ | ✅ | ✅ | ❌ |
+| View documents | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Invite members to committee | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Remove members from committee | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Manage organization settings | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Manage committee settings | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Export records | ✅ | ✅ | ✅ | ❌ | ❌ |
+
+---
+
+## How to Change Someone's Role
+
+You can update a member's committee-level role at any time from the committee's settings page.
+
+<Steps>
+  <Step title="Open Committee Settings">
+    Navigate to the committee where you want to update the member's role. Click the **Settings** icon or select **Committee Settings** from the committee menu.
+  </Step>
+  <Step title="Go to the Members Tab">
+    Select the **Members** tab to see a list of all current committee members and their assigned roles.
+  </Step>
+  <Step title="Open the Member's Profile">
+    Find the member whose role you want to change. Click their name or the **⋯** (more options) button next to their entry to open their member profile within the committee.
+  </Step>
+  <Step title="Select a New Role">
+    Open the **Role** dropdown and select the new role you want to assign: Chair, Secretary, Member, or Observer.
+  </Step>
+  <Step title="Save the Change">
+    Click **Save** or **Update Role** to confirm. The member's permissions update immediately. They will receive a notification informing them of their new role.
+  </Step>
+</Steps>
+
+To change a member's organization-level role (between Organization Admin and Organization Member), navigate to **Settings → Members**, find the person in the directory, and select their new role from the **Organization Role** dropdown.
+
+<Warning>
+  Downgrading an Organization Admin to Organization Member removes their access to all organization-wide settings immediately, including billing and member management. Make sure at least one other Organization Admin exists before removing the role from a user.
+</Warning>
+
+---
+
+## Role FAQs
+
+<Accordion title="Can the same person be both Chair and Secretary in a committee?">
+  No. Each person holds exactly one role within a given committee. If your committee is small and one person handles both responsibilities, assign them the **Chair** role — Chairs have all the permissions that Secretaries have, plus the ability to call votes and approve minutes.
+</Accordion>
+
+<Accordion title="Can an Organization Admin be overruled by a committee Chair?">
+  No. Organization Admins have full access to all committees regardless of their committee-level role assignment. An Organization Admin who is also a Member in a committee retains admin-level permissions by virtue of their organization role.
+</Accordion>
+
+<Accordion title="What happens to a member's data when their role is changed?">
+  All existing activity — votes cast, minutes they contributed to, documents they uploaded — is preserved regardless of role changes. Role changes only affect future permissions, not historical records.
+</Accordion>

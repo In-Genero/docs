@@ -1,0 +1,82 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "willow",
+  "name": "Comitari",
+  "colors": {
+    "primary": "#6B4F9E",
+    "light": "#8C6CC2",
+    "dark": "#4A357A"
+  },
+  "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "account-setup"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/committees",
+              "concepts/meetings",
+              "concepts/decisions",
+              "concepts/members"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/create-committee",
+              "guides/run-meeting",
+              "guides/voting",
+              "guides/manage-members",
+              "guides/documents"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/organization-settings",
+              "configuration/roles-permissions",
+              "configuration/notifications"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "faq",
+              "troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:support@comitari.ingenero.es"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Go to App",
+      "href": "https://comitari.ingenero.es"
+    }
+  },
+  "footer": {
+    "socials": {}
+  }
+}

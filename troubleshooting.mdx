@@ -1,0 +1,199 @@
+---
+title: "Troubleshooting Guide for Comitari — Common Issues"
+sidebarTitle: "Troubleshooting"
+description: "Step-by-step guidance for resolving the most common issues in Comitari, from login problems to missing votes, notifications, and document visibility."
+---
+
+Most issues you encounter in Comitari have a straightforward fix. This page walks you through the most common problems — including login failures, missing notifications, and permission-related issues — so you can resolve them quickly without waiting for support. Work through the steps for your issue in order; each step narrows down the cause before moving to the next. If none of the steps resolve your problem, the **Still need help?** section at the bottom of this page explains how to reach the support team.
+
+---
+
+<Accordion title="I didn't receive my invitation email">
+  If you are expecting an invitation to join a Comitari organization or committee but no email has arrived, follow these steps:
+
+  <Steps>
+    <Step title="Check your spam or junk folder">
+      Invitation emails are sent from the Comitari platform. Some email providers route automated messages to spam. Search your spam, junk, or promotions folder for an email from `no-reply@comitari.ingenero.es` or with the subject line containing "Comitari invitation".
+    </Step>
+    <Step title="Check that the correct email address was used">
+      Ask the administrator who sent the invitation to confirm which email address they used. If it differs from your usual address, ask them to resend it to the correct one.
+    </Step>
+    <Step title="Ask the administrator to resend the invitation">
+      An organization administrator can resend invitations from **Organization Settings → Members → Pending Invitations**. They should locate your entry, click the **⋯** menu, and select **Resend Invitation**. A new link will be generated and emailed to you.
+    </Step>
+    <Step title="Check whether the invitation link has expired">
+      Invitation links are valid for a limited time. If the original invitation was sent more than 7 days ago, the link may have expired even if you find the email. Ask the administrator to send a fresh invitation.
+    </Step>
+  </Steps>
+
+  <Tip>
+    Add `no-reply@comitari.ingenero.es` to your email contacts or allowlist to prevent future platform emails from being filtered.
+  </Tip>
+</Accordion>
+
+<Accordion title="I can't log in to my account">
+  If you are unable to log in, work through the following checks before contacting support:
+
+  <Steps>
+    <Step title="Reset your password">
+      On the login page, click **Forgot password?** and enter the email address associated with your account. You will receive a password reset link. Follow the link to set a new password, then try logging in again.
+    </Step>
+    <Step title="Verify your account is activated">
+      If you only just created your account, check that you clicked the verification link sent to your email. Unverified accounts cannot log in. If you can't find the verification email, use the **Resend verification email** option on the login page.
+    </Step>
+    <Step title="Clear your browser cache and cookies">
+      A stale session or corrupted cookie can prevent a successful login. Clear your browser's cache and cookies, then try again. Alternatively, open a private or incognito window to test whether the issue is browser-specific.
+    </Step>
+    <Step title="Try a different browser or device">
+      If clearing the cache doesn't help, try logging in from a different browser (e.g., Chrome, Firefox, Safari) or a different device. This rules out browser extension conflicts.
+    </Step>
+    <Step title="Check for an account lockout">
+      Multiple failed login attempts can temporarily lock an account. Wait 15 minutes, then try again with the correct credentials, or use the password reset flow to regain access.
+    </Step>
+  </Steps>
+
+  <Note>
+    If your organization uses single sign-on (SSO), you must log in through your organization's identity provider rather than the standard Comitari login form. Contact your IT administrator if you are unsure which login method to use.
+  </Note>
+</Accordion>
+
+<Accordion title="The meeting I scheduled isn't showing for other members">
+  Meetings in Comitari are only visible to members once they have been formally shared or published. If your colleagues cannot see a meeting you created, check the following:
+
+  <Steps>
+    <Step title="Confirm the agenda has been published">
+      A draft meeting is only visible to the Chair and Secretary until it is published. Open the meeting, navigate to the **Agenda** tab, and click **Publish Agenda**. Once published, committee members with access will see the meeting in their dashboard.
+    </Step>
+    <Step title="Check the meeting's committee assignment">
+      Confirm that the meeting is assigned to the correct committee. If it was accidentally created under a different committee, members of the intended committee will not see it. Edit the meeting details to correct the assignment.
+    </Step>
+    <Step title="Verify that affected members belong to the committee">
+      Navigate to **Committee Settings → Members** and confirm that the people who cannot see the meeting are listed as active members. If a member is missing, add them and they will gain access immediately.
+    </Step>
+    <Step title="Check member permissions">
+      Some roles (such as restricted observers) may not have view access to all meetings. Review the role assigned to the affected member and adjust it if necessary under **Committee Settings → Roles**.
+    </Step>
+  </Steps>
+</Accordion>
+
+<Accordion title="Members can't vote">
+  If committee members are telling you they cannot cast their vote, the most likely cause is that the vote has not been opened yet or their role does not grant voting rights.
+
+  <Steps>
+    <Step title="Check that the vote has been opened by the Chair">
+      Votes in Comitari must be explicitly opened before members can cast ballots. As the Chair (or an administrator), navigate to the relevant meeting or resolution, locate the vote item, and click **Open Vote**. Members will be notified and the ballot will become available to them.
+    </Step>
+    <Step title="Confirm the vote window is still active">
+      If the vote was set with a time window, check whether it has already closed. A closed vote cannot accept new responses. If the window closed prematurely, you can create a new vote with an extended window — consult your governance rules before doing so.
+    </Step>
+    <Step title="Review the member's role and voting rights">
+      Navigate to **Committee Settings → Members** and confirm that the affected member has a role that includes voting rights (typically the "Member" role). Observers and guests are usually not entitled to vote. Update the member's role if it was set incorrectly.
+    </Step>
+    <Step title="Ask the member to refresh the page">
+      Occasionally a member's browser may be showing a cached view of the meeting. Ask them to hard-refresh the page (Ctrl+Shift+R on Windows/Linux, Cmd+Shift+R on macOS) or log out and back in.
+    </Step>
+  </Steps>
+
+  <Warning>
+    Do not open a vote a second time to allow a member to vote if the original vote has already closed and other members have cast ballots. This changes the voting window for everyone and may invalidate the quorum record. Contact support for guidance if this situation arises.
+  </Warning>
+</Accordion>
+
+<Accordion title="I can't see the minutes after the meeting">
+  Minutes in Comitari go through a draft and approval workflow before they become visible to all committee members. If you cannot see the minutes for a meeting that has concluded, the most likely reason is that they have not yet been approved and published.
+
+  <Steps>
+    <Step title="Check whether the minutes are still in draft">
+      The Chair or Secretary drafts the minutes after the meeting. Until they are approved and published, only the drafter can see them. If you are the Chair or Secretary, navigate to the meeting and check the **Minutes** tab for a draft in progress.
+    </Step>
+    <Step title="Approve and publish the minutes">
+      If you have the authority to approve minutes (Chair, Secretary, or an organization administrator), open the draft, review it, and click **Approve & Publish**. Once published, all committee members with view access will be able to read the minutes.
+    </Step>
+    <Step title="Check your committee role">
+      If you are a committee member (not the drafter), and the minutes have been published, confirm that your role includes read access to minutes. Restricted roles may not have this permission. Contact your committee Chair or organization administrator to update your access.
+    </Step>
+  </Steps>
+
+  <Note>
+    Some organizations require minutes to go through a formal ratification vote at the next meeting before they are published. Check your governance rules to understand whether your organization follows this practice.
+  </Note>
+</Accordion>
+
+<Accordion title="A member appears in the wrong committee">
+  If a member has been added to the wrong committee — or appears in a committee they should not belong to — you can correct this quickly without losing any of their existing contribution history.
+
+  <Steps>
+    <Step title="Remove the member from the incorrect committee">
+      As an administrator or committee Chair, navigate to the incorrect committee, open **Committee Settings → Members**, locate the member, click the **⋯** menu next to their name, and select **Remove from Committee**. Confirm the action when prompted. This does not delete the member's account or remove them from the organization.
+    </Step>
+    <Step title="Add the member to the correct committee">
+      Navigate to the correct committee, open **Committee Settings → Members**, and click **Add Member**. Search for the member by name or email and assign them the appropriate role.
+    </Step>
+    <Step title="Notify the member">
+      The member will receive a notification about the change. If they have any pending votes or agenda items in the incorrect committee, review those items before removing them to ensure no governance gaps are created.
+    </Step>
+  </Steps>
+
+  <Tip>
+    To prevent this in the future, double-check the selected committee name before clicking **Add Member**, especially in organizations with similarly named committees (e.g., "Finance Committee" and "Finance Subcommittee").
+  </Tip>
+</Accordion>
+
+<Accordion title="I uploaded a document but members can't see it">
+  Documents uploaded to Comitari have visibility settings that control who can access them. If members report that a document you uploaded is not visible to them, follow these steps:
+
+  <Steps>
+    <Step title="Check the document's visibility setting">
+      Navigate to the meeting or committee where you uploaded the document. Open the document's details or properties and look for the **Visibility** or **Access** setting. If it is set to **Private** or **Draft**, only you (and administrators) can see it. Change the setting to **Committee Members** or the appropriate audience.
+    </Step>
+    <Step title="Confirm the document is attached to the correct meeting or committee">
+      A document uploaded to one meeting is not automatically visible in other meetings or in the general committee library. Confirm that it is attached to the meeting where members are looking for it.
+    </Step>
+    <Step title="Ask members to refresh their view">
+      If the visibility setting was recently changed, members may need to refresh the page to see the updated access. Ask them to reload the meeting page.
+    </Step>
+    <Step title="Verify the affected members' roles">
+      Some roles may have document access restricted by default. Check **Committee Settings → Roles** to ensure the role assigned to the affected members includes document read permissions.
+    </Step>
+  </Steps>
+</Accordion>
+
+<Accordion title="Notifications are not arriving">
+  Comitari sends notifications by email and, where applicable, through in-app alerts. If you or a member are not receiving them, follow these steps:
+
+  <Steps>
+    <Step title="Check your spam or junk folder">
+      Email notifications from Comitari may be filtered by your email provider. Search your spam or junk folder for emails from `no-reply@comitari.ingenero.es`. If you find them there, mark them as "not spam" to train your email filter.
+    </Step>
+    <Step title="Verify your email address in your profile">
+      Go to **Profile Settings → Contact Details** and confirm that your email address is correct and has been verified. Notifications are sent to the verified address on file. If the address is wrong, update it and verify the new one.
+    </Step>
+    <Step title="Review your notification preferences">
+      Navigate to **Profile Settings → Notifications** and check which notification types are enabled. If a category (such as meeting reminders or vote alerts) is turned off, you will not receive those emails. Turn on the types of notifications you want to receive.
+    </Step>
+    <Step title="Check organization-level notification settings">
+      Organization administrators can configure notification defaults for all members. If your preferences appear correct but notifications are still not arriving, ask your organization administrator to check the organization-wide notification configuration in **Organization Settings → Notifications**.
+    </Step>
+    <Step title="Confirm your email provider is not blocking the domain">
+      Corporate email systems sometimes block bulk or automated senders. Ask your IT department to allowlist the domain `comitari.ingenero.es` and the sending address `no-reply@comitari.ingenero.es`.
+    </Step>
+  </Steps>
+
+  <Note>
+    Changes to notification preferences take effect immediately, but it may take a few minutes for the next scheduled notification batch to include you. If you are expecting an imminent notification, check the in-app notification bell icon as a fallback.
+  </Note>
+</Accordion>
+
+---
+
+## Still need help?
+
+If you have worked through the relevant steps above and the issue persists, the Comitari support team is ready to help. When you write in, include a brief description of the problem, the steps you have already tried, and — where relevant — the name of the affected committee or meeting. This helps the team diagnose and resolve your issue as quickly as possible.
+
+<Card title="Contact Comitari Support" icon="envelope" href="mailto:support@comitari.ingenero.es">
+  Email the support team at **support@comitari.ingenero.es** with a description of your issue and any steps you have already tried.
+</Card>
+
+<Note>
+  The support team aims to respond to all enquiries within one business day. Response times may be longer during weekends and public holidays. For urgent governance issues — such as a vote that cannot be opened during a live meeting — include "URGENT" in your email subject line so the team can prioritize your request.
+</Note>

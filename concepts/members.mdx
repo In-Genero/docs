@@ -1,0 +1,89 @@
+---
+title: "Members, Roles, and Permissions in Comitari Explained"
+sidebarTitle: "Members"
+description: "Understand how members, organizational roles, and committee-level permissions work together to control access and participation in Comitari."
+---
+
+Members are the people within your organization who use Comitari to participate in governance. Every person who attends a meeting, casts a vote, or manages a committee is a member of your Comitari organization. Members are not interchangeable, however — what any given person can see and do is determined by the roles assigned to them, both at the organization level and within individual committees. Understanding how these two layers of roles interact is essential to setting up Comitari correctly and ensuring the right people have the right access.
+
+## The Two Layers of Roles
+
+Comitari uses a two-tier role model. The first tier is your **organization-level role**, which governs platform-wide capabilities like creating committees and managing billing. The second tier is your **committee-level role**, which governs what you can do within a specific committee. A person can have different committee-level roles in different committees — for example, serving as chair of one committee and as a regular member of another.
+
+## Organization-Level Roles
+
+Every member in Comitari has exactly one organization-level role. This role determines their top-level access to the platform.
+
+<CardGroup cols={2}>
+  <Card title="Organization Admin" icon="shield-halved" href="configuration/roles-permissions">
+    Full control over the entire Comitari organization. Can create and archive committees, manage all members, configure organization settings, and access every committee's records regardless of committee membership.
+  </Card>
+  <Card title="Organization Member" icon="user" href="configuration/roles-permissions">
+    A standard member of the organization. Can access committees they have been added to and participate according to their committee-level role. Cannot create committees or manage other members without committee-level authority.
+  </Card>
+</CardGroup>
+
+<Warning>
+  Organization Admin is a platform-wide role — it is not the same as being a Committee Chair or Committee Secretary. An Organization Admin who has not been added to a specific committee does not automatically have a voting seat in that committee's meetings. Conversely, a Committee Chair who is not an Organization Admin cannot create new committees, manage billing, or access committees they have not been assigned to. These two role systems are separate and complement each other.
+</Warning>
+
+## Committee-Level Roles
+
+Within each committee, every member holds one of three roles. These roles are assigned independently for each committee, so you can tailor access precisely to your governance structure.
+
+| Role | Description |
+|---|---|
+| **Chair** | Leads the committee. Schedules and manages meetings, sets agendas, opens and closes votes, and has final authority over the committee's operations. |
+| **Secretary** | Administers the committee. Records attendance, captures discussion notes, logs votes, and finalizes meeting minutes. |
+| **Member** | Participates in the committee. Attends meetings, contributes to deliberations, and casts votes on agenda items. |
+
+## Role Capabilities at a Glance
+
+The table below shows which actions each role can perform across the two levels of the platform.
+
+| Action | Org Admin | Chair | Secretary | Member |
+|---|:---:|:---:|:---:|:---:|
+| Create a new committee | ✅ | ❌ | ❌ | ❌ |
+| Archive a committee | ✅ | ❌ | ❌ | ❌ |
+| Invite members to the organization | ✅ | ❌ | ❌ | ❌ |
+| Add members to a committee | ✅ | ✅ | ❌ | ❌ |
+| Schedule a meeting | ✅ | ✅ | ✅ | ❌ |
+| Build and edit the agenda | ✅ | ✅ | ✅ | ❌ |
+| Record attendance | ✅ | ✅ | ✅ | ❌ |
+| Open and record a vote | ✅ | ✅ | ✅ | ❌ |
+| Cast a vote | ❌¹ | ✅ | ✅ | ✅ |
+| Finalize meeting minutes | ✅ | ✅ | ✅ | ❌ |
+| View meeting records and decisions | ✅ | ✅ | ✅ | ✅ |
+| Manage organization billing | ✅ | ❌ | ❌ | ❌ |
+
+<Info>
+  ¹ Organization Admins can cast votes only if they have also been added to the committee as a Chair, Secretary, or Member. Organization Admin alone does not grant a voting seat.
+</Info>
+
+## Adding Members to Your Organization
+
+There are two ways to bring people into your Comitari organization:
+
+<Accordion title="Inviting members by email">
+  Organization Admins can send email invitations directly from the **Members** section of the organization settings. Enter the person's email address, select their organization-level role (Admin or Member), and send the invitation. The recipient receives an email with a link to create their account and join the organization. The invitation link is valid for 72 hours.
+</Accordion>
+
+<Accordion title="Adding members to a committee">
+  Once a person is a member of your organization, a Committee Chair or Organization Admin can add them to a specific committee from the committee's **Members** tab. Select the person from your organization's member directory, choose their committee role (Chair, Secretary, or Member), and confirm. They will receive a notification that they have been added to the committee.
+</Accordion>
+
+## Member Profiles
+
+Each member in Comitari has a profile that captures their identity and participation across the organization. A member profile includes:
+
+- **Full name** — displayed on meeting records, attendance logs, and vote records.
+- **Email address** — used for login and all platform notifications.
+- **Organization role** — Admin or Member.
+- **Committee memberships** — a list of every committee the person belongs to and their role in each.
+- **Activity history** — a log of meetings attended and votes cast, visible to admins.
+
+Members can update their own name and notification preferences from their profile settings. Email address changes require verification. Organization Admins can update any member's organization-level role or remove them from the organization entirely.
+
+<Tip>
+  When onboarding a new governance structure, start by creating your committees and defining their mandates before adding members. Once the structure is in place, you can invite members and assign them to the right committees in one smooth workflow — rather than having members join before there is anywhere to put them.
+</Tip>
